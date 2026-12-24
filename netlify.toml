@@ -1,0 +1,18 @@
+[build]
+  command = "npm run build"
+  publish = "client/dist"
+
+# If you deploy the Express backend separately (e.g. on Render or Railway),
+# either set VITE_API_BASE_URL in Netlify Site Settings -> Environment Variables,
+# or uncomment the proxy rule below and replace with your backend URL:
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://your-backend-url.onrender.com/api/:splat"
+#   status = 200
+#   force = true
+
+# SPA fallback so refreshing /transactions, /budgets, /goals, /reports, /insights works
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

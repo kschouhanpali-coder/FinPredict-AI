@@ -1,0 +1,30 @@
+{
+  "name": "finpredict-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FinPredict AI - Smart Financial Predictor",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c green,cyan \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "build": "npm --workspace=shared run build && npm --workspace=server run build && npm --workspace=client run build",
+    "seed": "tsx scripts/generate-sample.ts",
+    "evaluate": "tsx server/src/ml/evaluate.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "npm --workspace=shared run typecheck && npm --workspace=server run typecheck && npm --workspace=client run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "concurrently": "10.1.0",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
