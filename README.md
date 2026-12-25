@@ -4,7 +4,7 @@
 
 ### Analyze. Predict. Plan.
 
-![License](https://img.shields.io/badge/License-TBD-blue?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Live-brightgreen?style=for-the-badge)
 ![Type](https://img.shields.io/badge/Type-Financial%20Predictor-0A66C2?style=for-the-badge)
 
@@ -111,7 +111,7 @@ project-folder/
 
 ## 📝 License
 
-[License name]
+MIT License - Free to use and modify
 
 ---
 
