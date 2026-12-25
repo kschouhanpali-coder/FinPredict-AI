@@ -1,5 +1,7 @@
 <div align="center">
 
+![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c7744&height=180&section=header&text=FinPredict%20AI&fontColor=ffffff&fontSize=48)
+
 # 📈 FinPredict AI 📈
 
 ### Smart Financial Predictor
@@ -9,7 +11,9 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Deploy](https://img.shields.io/badge/Deploy-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
-An AI-assisted financial prediction web app.
+*Turning financial data into insight.*
+
+[🚀 Demo](#-live-demo) • [✨ Features](#-features) • [🏁 Quick Start](#-quick-start) • [💻 Tech](#-technologies-used)
 
 </div>
 
@@ -27,9 +31,25 @@ An AI-assisted financial prediction web app.
 
 ## ✨ Features
 
-- 📊 **[Feature name]** - [what it does]
-- 🤖 **[AI prediction]** - [what it predicts, and from which inputs]
-- 📉 **[Charts or reports]** - [what the user sees]
+<table>
+<tr>
+<td align="center" width="33%"><h3>📊</h3><b>[Feature name]</b><br>[What it does]</td>
+<td align="center" width="33%"><h3>🤖</h3><b>[AI prediction]</b><br>[What it predicts]</td>
+<td align="center" width="33%"><h3>📉</h3><b>[Charts or reports]</b><br>[What the user sees]</td>
+</tr>
+</table>
+
+---
+
+## 🔄 How It Works
+
+```mermaid
+flowchart LR
+    A[👤 User] --> B[🖥️ Client]
+    B --> C[⚙️ Server]
+    C --> D[🤖 Prediction]
+    D --> B
+```
 
 ---
 
