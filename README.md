@@ -33,9 +33,9 @@
 
 <table>
 <tr>
-<td align="center" width="33%"><h3>📊</h3><b>[Feature name]</b><br>[What it does]</td>
-<td align="center" width="33%"><h3>🤖</h3><b>[AI prediction]</b><br>[What it predicts]</td>
-<td align="center" width="33%"><h3>📉</h3><b>[Charts or reports]</b><br>[What the user sees]</td>
+<td align="center" width="33%"><h3>🤖</h3><b>AI-Assisted Prediction</b><br>Financial estimates in your browser</td>
+<td align="center" width="33%"><h3>🧩</h3><b>Full-Stack Design</b><br>Client, server and shared code</td>
+<td align="center" width="33%"><h3>🧪</h3><b>Test Setup</b><br>Configured with Vitest</td>
 </tr>
 </table>
 
@@ -63,32 +63,22 @@ No installation needed. [Open the live demo](https://finpeditai.netlify.app).
 **Prerequisites:** Node.js and npm
 
 ```bash
-git clone https://github.com/kschouhanpali-coder/[repo-name].git
-cd [repo-name]
+# open the project folder first
 npm install
 cp .env.example .env   # add your own values
-npm run [dev-script]   # see "scripts" in package.json
+npm run                # lists the available scripts
 ```
-
----
-
-## 🎯 How to Use
-
-1. **Open** the app
-2. **Enter** [your financial data]
-3. **Predict** - [button or action]
-4. **Review** [the results]
 
 ---
 
 ## 💻 Technologies Used
 
-- **Language:** TypeScript
-- **Runtime:** Node.js
-- **Frontend / Backend:** [frameworks from package.json]
-- **AI:** [model or API]
-- **Testing:** Vitest
-- **Deployment:** Netlify
+| Area | Tool |
+|------|------|
+| 🔷 Language | TypeScript |
+| 🟢 Runtime | Node.js |
+| 🧪 Testing | Vitest |
+| ☁️ Deployment | Netlify |
 
 ---
 
@@ -116,14 +106,10 @@ Predictions are estimates for information only, not financial advice.
 
 ---
 
-## 📝 License
-
-[License name]
-
----
-
 <div align="center">
 
-**[Live Demo](https://finpeditai.netlify.app) | [GitHub](https://github.com/kschouhanpali-coder/[repo-name])**
+**[Live Demo](https://finpeditai.netlify.app)**
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c7744,100:0f2027&height=100&section=footer)
 
 </div>
